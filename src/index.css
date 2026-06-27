@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #030712;
+  --color-accent: #00F5FF;
+  --color-purple: #7C3AED;
+  --color-blue: #2563EB;
+  --color-pink: #FF2E63;
+  --color-white: #FFFFFF;
+  --color-gray: #94A3B8;
+
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-space: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+  html {
+    @apply antialiased scroll-smooth;
+  }
+  
+  body {
+    @apply bg-background text-white font-inter overflow-x-hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-orbitron tracking-wider;
+  }
+}
+
+@layer utilities {
+  .glassmorphism {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 10px var(--color-accent), 0 0 20px var(--color-accent);
+  }
+
+  .text-glow-purple {
+    text-shadow: 0 0 10px var(--color-purple), 0 0 20px var(--color-purple);
+  }
+
+  .text-glow-pink {
+    text-shadow: 0 0 10px var(--color-pink), 0 0 20px var(--color-pink);
+  }
+
+  .box-glow {
+    box-shadow: 0 0 15px rgba(0, 245, 255, 0.5);
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
